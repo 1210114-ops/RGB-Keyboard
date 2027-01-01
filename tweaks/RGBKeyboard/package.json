@@ -1,0 +1,154 @@
+{
+  "id": "com.rgbkeyboard.engine",
+  "name": "RGB Keyboard",
+  "version": "1.0.0",
+  "author": "莊濬鴻",
+  "section": "Customization",
+  "description": "鍵盤區 RGB 發光外框與背景染色（不阻擋觸控）。",
+  "prefs": [
+    {
+      "key": "enabled",
+      "title": "啟用",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "mode",
+      "title": "模式",
+      "kind": "choice",
+      "default": "Rainbow",
+      "options": [
+        "Static",
+        "Rainbow",
+        "RainbowCycle",
+        "RGBFlow",
+        "Breathing",
+        "RainbowBreathing",
+        "Neon",
+        "DualColor",
+        "CustomGradient"
+      ]
+    },
+    {
+      "key": "speed",
+      "title": "速度",
+      "kind": "slider",
+      "default": 50,
+      "min": 1,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "brightness",
+      "title": "亮度 %",
+      "kind": "slider",
+      "default": 100,
+      "min": 10,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "opacity",
+      "title": "邊框透明度 %",
+      "kind": "slider",
+      "default": 85,
+      "min": 5,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "bgOpacity",
+      "title": "背景染色 %",
+      "kind": "slider",
+      "default": 18,
+      "min": 0,
+      "max": 60,
+      "step": 1
+    },
+    {
+      "key": "thickness",
+      "title": "邊框粗細 pt",
+      "kind": "slider",
+      "default": 3,
+      "min": 1,
+      "max": 10,
+      "step": 0.5
+    },
+    {
+      "key": "corner",
+      "title": "圓角 pt",
+      "kind": "slider",
+      "default": 24,
+      "min": 0,
+      "max": 48,
+      "step": 1
+    },
+    {
+      "key": "glow",
+      "title": "發光強度",
+      "kind": "slider",
+      "default": 16,
+      "min": 0,
+      "max": 36,
+      "step": 1
+    },
+    {
+      "key": "height",
+      "title": "鍵盤區高度 pt",
+      "kind": "slider",
+      "default": 300,
+      "min": 200,
+      "max": 420,
+      "step": 2
+    },
+    {
+      "key": "inset",
+      "title": "左右內縮 pt",
+      "kind": "slider",
+      "default": 6,
+      "min": 0,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "key": "primary",
+      "title": "主色 #RRGGBB",
+      "kind": "text",
+      "default": "#FF2D78"
+    },
+    {
+      "key": "secondary",
+      "title": "副色 #RRGGBB",
+      "kind": "text",
+      "default": "#00D4FF"
+    },
+    {
+      "key": "reverse",
+      "title": "反向",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "lowPower",
+      "title": "低耗電",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "reduceMotion",
+      "title": "減少動畫",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "debug",
+      "title": "Debug log",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "kind": "note",
+      "title": "Level B：鍵盤區 RGB 外框+背景染色，不阻擋觸控。逐鍵上色無官方 script API，未支援。"
+    }
+  ]
+}
