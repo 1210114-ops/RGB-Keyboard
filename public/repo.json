@@ -1,0 +1,18 @@
+{
+ "name": "RGB Keyboard",
+ "description": "RGB keyboard glow overlay (Jinsb tweak).",
+ "icon": "icon.png",
+ "packages": [
+  {
+   "id": "com.rgbkeyboard.engine",
+   "name": "RGB Keyboard",
+   "version": "1.0.0",
+   "author": "莊濬鴻",
+   "description": "鍵盤區 RGB 發光外框與背景染色（不阻擋觸控）。",
+   "section": "Customization",
+   "file": "packages/com.rgbkeyboard.engine-1.0.0.json",
+   "sha256": "1ca391f3db91662a1b599e8eb19e8f858ecc0d835f4cf11cf07986d96d54afd3",
+   "icon": "icons/com.rgbkeyboard.engine.png"
+  }
+ ]
+}
